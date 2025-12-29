@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Submit your name</title>
+</head>
+<body>
+  <h1>Submit your name</h1>
+
+  <form method="POST">
+    <input type="text" name="name" placeholder="Your name" />
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Saved Names</h2>
+
+  <ul>
+    {% for user in users %}
+      <li>{{ user['id'] }} - {{ user['name'] }}</li>
+    {% else %}
+      <li>No data yet.</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
